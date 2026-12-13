@@ -3,4 +3,4 @@ requests
 numpy
 websocket-client
 python-telegram-bot
-tvdatafeed
+tvdatafeed-enhanced
