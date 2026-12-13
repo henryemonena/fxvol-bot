@@ -38,7 +38,7 @@ def ind(df):
     df['tr'] = np.maximum(df['high']-df['low'], np.maximum(abs(df['high']-df['close'].shift(1)), abs(df['low']-df['close'].shift(1))))
     df['atr'] = df['tr'].rolling(14).mean()
     return df
- def trend(sym):
+def trend(sym):
     df = get(sym, "240", 100)
     if df is None: return "NEUTRAL"
     df = ind(df)
