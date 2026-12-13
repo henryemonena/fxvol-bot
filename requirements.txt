@@ -1,4 +1,6 @@
 pandas
 requests
-tvDatafeed
 numpy
+websocket-client
+python-telegram-bot
+tvdatafeed
